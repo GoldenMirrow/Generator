@@ -102,7 +102,7 @@ La respuesta es directamente un `Bitmap` que se muestra en pantalla.
 ### Opción A — Compilar el APK
 
 ```bash
-git clone https://github.com/<tu-usuario>/Generator.git
+git clone https://github.com/GoldenMirrow/Generator.git
 cd Generator
 
 # Con Gradle (recomendado)
@@ -205,6 +205,6 @@ Distribuido bajo la licencia MIT. Consulta LICENSE para más detalles.
 
 👤 Autor
 
-Tu Nombre — @tu-usuario
+Tu Nombre — @GoldenMirrow 
 
 Hecho con ❤️ desde Termux, sin Android Studio.
