@@ -205,6 +205,6 @@ Distribuido bajo la licencia MIT. Consulta LICENSE para más detalles.
 
 👤 Autor
 
-Tu Nombre — @GoldenMirrow 
+@GoldenMirrow 
 
 Hecho con ❤️ desde Termux, sin Android Studio.
