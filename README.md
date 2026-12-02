@@ -1,4 +1,4 @@
-# Generator 🎨
+# Generator 
 
 Aplicación Android que **genera imágenes con IA** a partir de una descripción de texto.
 Elige un estilo artístico, una resolución, describe lo que imaginas y obtén tu
@@ -9,24 +9,24 @@ Construida en Java puro, sin librerías externas, y potenciada por
 
 ---
 
-## ✨ Características
+## Características
 
-- 🧠 **Generación de imágenes por IA** a partir de texto (prompt).
-- 🎨 **8 estilos artísticos**: Arte, Realista, Anime, Pixel, Cyberpunk, Acuarela,
+- **Generación de imágenes por IA** a partir de texto (prompt).
+- **8 estilos artísticos**: Arte, Realista, Anime, Pixel, Cyberpunk, Acuarela,
   Boceto y Fantasía — cada uno añade un prefijo al prompt para orientar el resultado.
-- 📐 **5 resoluciones predefinidas**: `512x512`, `768x768`, `1024x1024`, `768x1024`,
+-  **5 resoluciones predefinidas**: `512x512`, `768x768`, `1024x1024`, `768x1024`,
   `1024x768` (por defecto `1024x1024`).
-- 💾 **Guardado local** de la imagen generada en `Pictures/Generated/`.
-- 🌗 **Tema claro/oscuro** conmutable, persistido entre sesiones.
-- 🖼️ **Fondo animado** con carrusel de imágenes de muestra.
-- 📊 **Barra de progreso** que refleja el estado de la descarga.
-- 🔢 **Contador de caracteres** en el campo de prompt.
-- ⚡ Descarga con timeouts de 25 s para evitar bloqueos.
-- ♻️ Gestión de memoria correcta (`Bitmap.recycle()`) al regenerar o salir.
+- **Guardado local** de la imagen generada en `Pictures/Generated/`.
+- **Tema claro/oscuro** conmutable, persistido entre sesiones.
+-  **Fondo animado** con carrusel de imágenes de muestra.
+- **Barra de progreso** que refleja el estado de la descarga.
+- **Contador de caracteres** en el campo de prompt.
+- Descarga con timeouts de 25 s para evitar bloqueos.
+-  Gestión de memoria correcta (`Bitmap.recycle()`) al regenerar o salir.
 
 ---
 
-## 🕹️ Cómo se usa
+## Cómo se usa
 
 1. Abre **Generator**.
 2. Escribe lo que quieres generar en el campo de texto
@@ -40,7 +40,7 @@ Construida en Java puro, sin librerías externas, y potenciada por
 
 ---
 
-## 🧠 ¿Cómo funciona la generación?
+##  ¿Cómo funciona la generación?
 
 La app no ejecuta un modelo de IA localmente. Envía el prompt a la API pública y
 gratuita de **Pollinations.ai**:
@@ -74,12 +74,12 @@ URL         → https://image.pollinations.ai/prompt/fantas%C3%ADa%2C%20un%20cas
 
 La respuesta es directamente un `Bitmap` que se muestra en pantalla.
 
-> ⚠️ **Depende de un servicio externo.** Si Pollinations está caído o el prompt
+>  **Depende de un servicio externo.** Si Pollinations está caído o el prompt
 > tarda más de 25 segundos, la app muestra un error.
 
 ---
 
-## 📱 Requisitos
+## Requisitos
 
 | Componente | Versión |
 |------------|---------|
@@ -97,7 +97,7 @@ La respuesta es directamente un `Bitmap` que se muestra en pantalla.
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ### Opción A — Compilar el APK
 
@@ -125,7 +125,7 @@ Opción B — Instalar el APK precompilado
 
 ---
 
-🗂️ Estructura del proyecto
+Estructura del proyecto
 
 ```
 Generator/
@@ -148,7 +148,7 @@ Generator/
 
 ---
 
-🛠️ Tecnologías
+ Tecnologías
 
 · Lenguaje: Java 8
 · UI: Android Views clásicas (XML layouts, sin Jetpack Compose)
@@ -162,7 +162,7 @@ Cero dependencias externas de terceros. Solo el SDK de Android.
 
 ---
 
-⚠️ Limitaciones conocidas
+ Limitaciones conocidas
 
 · Requiere conexión a Internet; no hay caché ni modo offline.
 · No se guarda historial de imágenes generadas (solo la última en memoria).
@@ -175,7 +175,7 @@ Cero dependencias externas de terceros. Solo el SDK de Android.
 
 ---
 
-🤝 Contribuir
+Contribuir
 
 Los issues y pull requests son bienvenidos.
 
@@ -197,7 +197,7 @@ Ideas para contribuir:
 
 ---
 
-📄 Licencia
+ Licencia
 
 Distribuido bajo la licencia MIT. Consulta LICENSE para más detalles.
 
@@ -207,4 +207,3 @@ Distribuido bajo la licencia MIT. Consulta LICENSE para más detalles.
 
 @GoldenMirrow 
 
-Hecho con ❤️ desde Termux, sin Android Studio.
